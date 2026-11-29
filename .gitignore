@@ -1,0 +1,14 @@
+# Raw and cleaned datasets
+01_Dataset/raw_data/
+01_Dataset/cleaned_data/
+*.csv
+
+# Large Excel workbooks
+02_Workbook/*.xlsm
+02_Workbook/*.xlsx
+
+# Temporary Excel files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
