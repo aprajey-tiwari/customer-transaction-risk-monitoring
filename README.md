@@ -99,6 +99,22 @@ This project is developed for educational and portfolio demonstration purposes. 
 **Primary Technology:** Microsoft Excel  
 **Automation:** VBA
 
+## Dataset Access
+
+Dataset: Credit Card Transactions Fraud Detection
+
+Source: Kaggle – kartik2112
+
+Download:
+https://www.kaggle.com/datasets/kartik2112/fraud-detection
+
+Files required:
+- fraudTrain.csv
+- fraudTest.csv
+
+Note: Raw dataset files and the Excel workbook are excluded
+from this repository because of their large file sizes.
+
 ## Project Screenshots
 
 ### Management Dashboard
