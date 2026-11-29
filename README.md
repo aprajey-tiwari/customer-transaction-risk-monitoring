@@ -98,3 +98,23 @@ This project is developed for educational and portfolio demonstration purposes. 
 **Domain:** Financial Services | Fraud Analytics | Risk Monitoring  
 **Primary Technology:** Microsoft Excel  
 **Automation:** VBA
+
+## Project Screenshots
+
+### Management Dashboard
+![Customer Transaction Risk Monitoring Dashboard](01_main_dashboard.png)
+
+### Fraud Overview
+![Fraud Overview](02_fraud_overview.png)
+
+### Merchant Risk Analysis
+![Merchant Risk Analysis](03_merchant_risk.png)
+
+### Category Risk Analysis
+![Category Risk Analysis](04_category_risk.png)
+
+### Transaction Time Analysis
+![Transaction Time Analysis](05_time_risk.png)
+
+### Data Quality Assessment
+![Data Quality Assessment](06_data_quality.png)
